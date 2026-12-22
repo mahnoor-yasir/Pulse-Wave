@@ -1,8 +1,4 @@
-Here is a complete, fully formatted, professional **README.md** for your **PulseWave** repository. It includes colorful badges, emojis, structured tables, architecture overview, and setup instructions matching your actual FYP documentation.
 
-Copy and paste this directly into your `README.md` file on GitHub:
-
-```markdown
 <div align="center">
 
 # 🩸 PulseWave
