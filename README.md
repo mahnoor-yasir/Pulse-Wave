@@ -247,9 +247,9 @@ flutter run
 ### ⚠️ Disclaimer
 PulseWave is an **academic Final Year Project** developed at UMT. It is a coordination tool only and does **not** provide medical advice, blood safety judgements, or clinical guarantees. All learned results are based on synthetic simulation data.
 
-**Made with ❤️ and ☕ in Lahore, Pakistan 🇵🇰**
+
 
 </div>
-```
 
----
+
+
